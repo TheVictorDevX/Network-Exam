@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\bin\Debug\net8.0-windows\NetworkTask2Server.exe
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\bin\Debug\net8.0-windows\NetworkTask2Server.deps.json
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\bin\Debug\net8.0-windows\NetworkTask2Server.runtimeconfig.json
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\bin\Debug\net8.0-windows\NetworkTask2Server.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\bin\Debug\net8.0-windows\NetworkTask2Server.pdb
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.Form1.resources
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\refint\NetworkTask2Server.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.pdb
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\NetworkTask2Server.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask2Server\NetworkTask2Server\obj\Debug\net8.0-windows\ref\NetworkTask2Server.dll

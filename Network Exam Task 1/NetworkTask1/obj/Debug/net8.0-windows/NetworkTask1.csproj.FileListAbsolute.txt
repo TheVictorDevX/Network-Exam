@@ -1,0 +1,32 @@
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.exe
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.deps.json
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.runtimeconfig.json
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.pdb
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.Form1.resources
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\refint\NetworkTask1.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.pdb
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1\NetworkTask1\obj\Debug\net8.0-windows\ref\NetworkTask1.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.exe
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.deps.json
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.runtimeconfig.json
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\bin\Debug\net8.0-windows\NetworkTask1.pdb
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.Form1.resources
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\refint\NetworkTask1.dll
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.pdb
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\NetworkTask1.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Retake Exam\NetworkTask1 (Almost Completed)\NetworkTask1\obj\Debug\net8.0-windows\ref\NetworkTask1.dll
